@@ -1,0 +1,1773 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>
+      탐뷰티 더 클라우드 플럼핑 립 라이너 · 네이버 블로그 체험단 가이드
+    </title>
+    <style>
+      :root {
+        --tb-ivory: #fef8f3;
+        --tb-nude: #fdeee4;
+        --tb-peach: #f8ddd0;
+        --tb-sand: #f0cfc0;
+        --tb-terra: #c9a07a;
+        --tb-rose: #d4856a;
+        --tb-dusty: #c96b8e;
+        --tb-wine: #8b2c3e;
+        --tb-ink: #2a2a2a;
+        --tb-warm: #7a5c52;
+        --tb-cream: #faf8f5;
+        --tb-line: #ede8e0;
+        --naver: #03c75a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+        background: var(--tb-cream);
+        color: var(--tb-ink);
+        margin: 0;
+        padding: 40px 20px;
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .hero {
+        background: linear-gradient(
+          135deg,
+          #fef8f3 0%,
+          #f8ddd0 50%,
+          #e8b89a 100%
+        );
+        border-radius: 20px;
+        padding: 40px 34px;
+        margin-bottom: 28px;
+        box-shadow: 0 20px 40px -20px rgba(139, 44, 62, 0.22);
+        position: relative;
+        overflow: hidden;
+      }
+      .hero::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at 85% 15%,
+          rgba(201, 160, 122, 0.3),
+          transparent 50%
+        );
+      }
+      .hero .tag {
+        position: relative;
+        display: inline-block;
+        background: var(--naver);
+        color: #fff;
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 12px;
+        letter-spacing: 2px;
+        margin-bottom: 12px;
+        font-weight: 700;
+      }
+      .hero h1 {
+        position: relative;
+        margin: 0 0 8px;
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: -0.5px;
+      }
+      .hero p {
+        position: relative;
+        margin: 0;
+        font-size: 14px;
+        color: var(--tb-warm);
+      }
+      .hero .meta {
+        position: relative;
+        margin-top: 18px;
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .hero .meta span {
+        background: rgba(255, 255, 255, 0.7);
+        padding: 6px 12px;
+        border-radius: 8px;
+        font-size: 12px;
+        color: var(--tb-warm);
+        border: 1px solid rgba(201, 160, 122, 0.3);
+      }
+
+      .sec {
+        background: #fff;
+        border-radius: 16px;
+        padding: 26px;
+        margin-bottom: 22px;
+        box-shadow: 0 4px 20px -10px rgba(139, 44, 62, 0.1);
+        border: 1px solid var(--tb-line);
+      }
+      .sec h2 {
+        margin: 0 0 6px;
+        font-size: 19px;
+        color: var(--tb-wine);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .sec h2 .num {
+        background: var(--tb-terra);
+        color: #fff;
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .sec .lead {
+        color: var(--tb-warm);
+        font-size: 13px;
+        margin: 0 0 18px;
+      }
+      .sec h3 {
+        font-size: 15px;
+        color: var(--tb-ink);
+        margin: 18px 0 8px;
+        padding-left: 10px;
+        border-left: 3px solid var(--tb-terra);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 12px;
+      }
+      .kv {
+        background: var(--tb-cream);
+        border-radius: 12px;
+        padding: 13px 15px;
+        border-left: 3px solid var(--tb-terra);
+      }
+      .kv .k {
+        font-size: 11px;
+        color: var(--tb-terra);
+        font-weight: 700;
+        letter-spacing: 1px;
+        margin-bottom: 4px;
+      }
+      .kv .v {
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      /* 핵심 소구점 카드 */
+      .pitch-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 14px;
+        margin-top: 10px;
+      }
+      .pitch {
+        background: linear-gradient(135deg, #fff, var(--tb-cream));
+        border: 1px solid var(--tb-line);
+        border-radius: 14px;
+        padding: 18px;
+        position: relative;
+      }
+      .pitch .badge {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        background: var(--tb-wine);
+        color: #fff;
+        font-size: 10px;
+        padding: 3px 9px;
+        border-radius: 999px;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+      .pitch h4 {
+        margin: 0 0 8px;
+        font-size: 16px;
+        color: var(--tb-ink);
+      }
+      .pitch .keywords {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 8px 0;
+      }
+      .pitch .keywords span {
+        background: var(--tb-peach);
+        color: var(--tb-wine);
+        font-size: 11px;
+        padding: 3px 9px;
+        border-radius: 999px;
+        font-weight: 600;
+      }
+      .pitch p {
+        margin: 6px 0 0;
+        font-size: 12.5px;
+        color: var(--tb-warm);
+        line-height: 1.6;
+      }
+
+      /* 컬러 */
+      .color-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 12px;
+        margin-top: 10px;
+      }
+      .color-card {
+        background: #fff;
+        border: 1px solid var(--tb-line);
+        border-radius: 12px;
+        padding: 12px;
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+      }
+      .color-card .chip {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        flex-shrink: 0;
+        box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+      }
+      .color-card .no {
+        font-size: 10px;
+        color: var(--tb-terra);
+        font-weight: 700;
+        letter-spacing: 1.5px;
+      }
+      .color-card .name {
+        font-size: 13px;
+        font-weight: 700;
+        margin: 1px 0;
+      }
+      .color-card .mood {
+        font-size: 10.5px;
+        color: var(--tb-warm);
+      }
+
+      /* 구조 단계 */
+      .steps {
+        display: grid;
+        gap: 12px;
+        counter-reset: stepn;
+      }
+      .step {
+        display: grid;
+        grid-template-columns: 42px 1fr;
+        gap: 14px;
+        background: var(--tb-cream);
+        border-radius: 12px;
+        padding: 14px 16px;
+        border-left: 3px solid var(--tb-dusty);
+      }
+      .step .n {
+        counter-increment: stepn;
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        background: var(--tb-wine);
+        color: #fff;
+        font-weight: 800;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+      }
+      .step .n::before {
+        content: counter(stepn);
+      }
+      .step h4 {
+        margin: 0 0 4px;
+        font-size: 14.5px;
+      }
+      .step p {
+        margin: 0;
+        font-size: 12.5px;
+        color: var(--tb-warm);
+      }
+      .step .eg {
+        margin-top: 8px;
+        background: #fff;
+        border: 1px dashed var(--tb-line);
+        padding: 8px 10px;
+        border-radius: 8px;
+        font-size: 12px;
+        color: var(--tb-ink);
+      }
+      .step .eg b {
+        color: var(--tb-wine);
+      }
+
+      /* 키워드 박스 */
+      .kw-box {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 12px;
+      }
+      .kw-card {
+        background: var(--tb-cream);
+        border-radius: 12px;
+        padding: 14px;
+        border-left: 3px solid var(--tb-terra);
+      }
+      .kw-card .title {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--tb-terra);
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+      }
+      .kw-card .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .kw-card .chip {
+        background: #fff;
+        border: 1px solid var(--tb-line);
+        border-radius: 999px;
+        padding: 4px 10px;
+        font-size: 12px;
+        color: var(--tb-ink);
+      }
+      .kw-card .chip.strong {
+        background: var(--tb-wine);
+        border-color: var(--tb-wine);
+        color: #fff;
+        font-weight: 700;
+      }
+
+      /* 체크리스트 */
+      .check {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 10px;
+      }
+      .check-item {
+        background: var(--tb-cream);
+        border-radius: 10px;
+        padding: 12px 14px;
+        font-size: 13px;
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+      }
+      .check-item::before {
+        content: '✓';
+        color: var(--tb-terra);
+        font-weight: 800;
+      }
+
+      /* 금지 표현 */
+      .ban {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .ban .col {
+        border-radius: 12px;
+        padding: 14px;
+      }
+      .ban .ok {
+        background: #eef8f1;
+        border: 1px solid #cce5d4;
+      }
+      .ban .ng {
+        background: #fbeef0;
+        border: 1px solid #e9cdd2;
+      }
+      .ban h4 {
+        margin: 0 0 8px;
+        font-size: 14px;
+      }
+      .ban .ok h4 {
+        color: #2a7a43;
+      }
+      .ban .ng h4 {
+        color: #a5364a;
+      }
+      .ban ul {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 12.5px;
+        line-height: 1.7;
+      }
+      .ban ul li {
+        color: var(--tb-ink);
+      }
+
+      /* 제목 예시 */
+      .title-list {
+        display: grid;
+        gap: 8px;
+      }
+      .title-list .t {
+        background: var(--tb-cream);
+        border-radius: 10px;
+        padding: 10px 14px;
+        font-size: 13.5px;
+        font-weight: 600;
+        border-left: 3px solid var(--tb-dusty);
+      }
+      .title-list .t .note {
+        display: block;
+        font-size: 11px;
+        color: var(--tb-warm);
+        font-weight: 400;
+        margin-top: 3px;
+      }
+
+      .hashtag-box {
+        background: var(--tb-cream);
+        border-radius: 12px;
+        padding: 14px 16px;
+        font-size: 13px;
+        color: var(--tb-wine);
+        line-height: 1.8;
+        word-break: keep-all;
+      }
+
+      .footer {
+        text-align: center;
+        color: var(--tb-warm);
+        font-size: 12px;
+        margin-top: 28px;
+        padding: 18px;
+      }
+
+      /* ==== 사진 디렉션 ==== */
+      .photo-setup {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 12px;
+        margin-top: 12px;
+      }
+      .setup-card {
+        background: var(--tb-cream);
+        border-radius: 12px;
+        padding: 14px 16px;
+        border-top: 3px solid var(--tb-terra);
+      }
+      .setup-card .ic {
+        font-size: 22px;
+        margin-bottom: 6px;
+      }
+      .setup-card h4 {
+        margin: 0 0 6px;
+        font-size: 14px;
+        color: var(--tb-wine);
+      }
+      .setup-card ul {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 12.5px;
+        line-height: 1.7;
+        color: var(--tb-ink);
+      }
+      .setup-card ul b {
+        color: var(--tb-wine);
+      }
+
+      .shots {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+        gap: 16px;
+        margin-top: 14px;
+      }
+      .shot {
+        background: #fff;
+        border: 1px solid var(--tb-line);
+        border-radius: 14px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 4px 14px -8px rgba(139, 44, 62, 0.15);
+      }
+      .shot .frame {
+        aspect-ratio: 4/5;
+        background: var(--tb-cream);
+        position: relative;
+        border-bottom: 1px solid var(--tb-line);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .shot .frame .no {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background: var(--tb-ink);
+        color: #fef8f3;
+        font-size: 10px;
+        padding: 3px 9px;
+        border-radius: 999px;
+        font-weight: 800;
+        letter-spacing: 1.5px;
+        z-index: 3;
+      }
+      .shot .frame .ratio {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background: rgba(255, 255, 255, 0.95);
+        color: var(--tb-warm);
+        font-size: 9px;
+        padding: 3px 8px;
+        border-radius: 5px;
+        font-weight: 800;
+        letter-spacing: 0.5px;
+        z-index: 3;
+      }
+      .shot .frame .diag {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      /* 다이어그램 공통 */
+      .diag-box {
+        width: 72%;
+        height: 72%;
+        border: 1.5px dashed rgba(139, 44, 62, 0.35);
+        border-radius: 10px;
+        position: relative;
+        background: #fff;
+      }
+      .diag-box .third-v,
+      .diag-box .third-h {
+        position: absolute;
+        background: rgba(201, 160, 122, 0.35);
+      }
+      .diag-box .third-v {
+        width: 1px;
+        top: 0;
+        bottom: 0;
+      }
+      .diag-box .third-h {
+        height: 1px;
+        left: 0;
+        right: 0;
+      }
+      .diag-subject {
+        position: absolute;
+        border-radius: 50%;
+      }
+      .shot-body {
+        padding: 14px 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .shot-body .title {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+      }
+      .shot-body .title h4 {
+        margin: 0;
+        font-size: 15px;
+        color: var(--tb-ink);
+      }
+      .shot-body .title .pri {
+        background: var(--tb-wine);
+        color: #fff;
+        font-size: 9.5px;
+        padding: 2px 8px;
+        border-radius: 999px;
+        letter-spacing: 0.5px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .shot-body .title .pri.soft {
+        background: var(--tb-terra);
+      }
+      .shot-meta {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 6px 10px;
+        font-size: 11.5px;
+        color: var(--tb-ink);
+      }
+      .shot-meta .k {
+        color: var(--tb-terra);
+        font-weight: 700;
+        font-size: 9.5px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
+      .shot-tip {
+        background: var(--tb-cream);
+        border-radius: 8px;
+        padding: 8px 10px;
+        font-size: 11.5px;
+        color: var(--tb-warm);
+        line-height: 1.55;
+      }
+      .shot-tip b {
+        color: var(--tb-wine);
+      }
+
+      @media (max-width: 640px) {
+        .ban {
+          grid-template-columns: 1fr;
+        }
+        .shot-meta {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <section class="hero">
+        <span class="tag">NAVER BLOG · 체험단 가이드</span>
+        <h1>
+          탐뷰티 더 클라우드 플럼핑 립 라이너<br />네이버 블로그 체험단 가이드
+        </h1>
+        <p>
+          블로거 전달용 · <b>사진 중심</b> 포스팅 작성 가이드 (공식 SNS 재활용
+          目的)
+        </p>
+        <div class="meta">
+          <span>💄 제품: 더 클라우드 플럼핑 립 라이너</span>
+          <span>🎨 6 컬러</span>
+          <span>📝 네이버 블로그 1건</span>
+          <span>📸 사진 10컷 · 구도 디렉션 포함</span>
+        </div>
+      </section>
+
+      <!-- 0. 캠페인 개요 -->
+      <section class="sec">
+        <h2><span class="num">0</span>캠페인 개요</h2>
+        <div class="grid">
+          <div class="kv">
+            <div class="k">제품명 (정식)</div>
+            <div class="v">더 클라우드 플럼핑 립 라이너</div>
+          </div>
+          <div class="kv">
+            <div class="k">영문명</div>
+            <div class="v">The Cloud Plumping Lip Liner</div>
+          </div>
+          <div class="kv">
+            <div class="k">브랜드</div>
+            <div class="v">탐뷰티 (TAM BEAUTY)</div>
+          </div>
+          <div class="kv">
+            <div class="k">정가</div>
+            <div class="v">14,000원</div>
+          </div>
+          <div class="kv">
+            <div class="k">컬러</div>
+            <div class="v">6 호수 (호수 선택 가능)</div>
+          </div>
+          <div class="kv">
+            <div class="k">제공 내역</div>
+            <div class="v">7만 원 상당 제품(리뷰 제품 포함)</div>
+          </div>
+          <div class="kv">
+            <div class="k">포스팅 분량</div>
+            <div class="v">이미지 10컷 이상 · 글자 1,500자 이상</div>
+          </div>
+          <div class="kv">
+            <div class="k">유지 기간</div>
+            <div class="v">최소 6개월</div>
+          </div>
+          <div class="kv">
+            <div class="k">2차 활용 동의</div>
+            <div class="v">해당 체험단 업로드 콘텐츠는 탐뷰티 공식 SNS, 상세페이지에 2차 활용될 수 있습니다. 해당 사항에 동의를 하셔야 진행이 가능합니다.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. 핵심 소구점 (MUST) -->
+      <section class="sec">
+        <h2><span class="num">1</span>핵심 소구점 (MUST)</h2>
+        <p class="lead">
+          아래 5가지 중 <b>최소 3가지</b>는 반드시 포스팅에 녹여주세요. 특히
+          ①②는 필수입니다.
+        </p>
+        <div class="pitch-grid">
+          <div class="pitch">
+            <span class="badge">MUST 01</span>
+            <h4>선 하나로 입술 볼륨까지</h4>
+            <div class="keywords">
+              <span>#플럼핑라이너</span><span>#입술볼륨</span
+              ><span>#볼륨립</span>
+            </div>
+            <p>
+              단순 라이너가 아닌 <b>플럼핑 효과</b>를 전면에 배치. "선만
+              그었는데 입술이 도톰해 보여요" 등 체감 후기 형식으로 서술.
+            </p>
+          </div>
+          <div class="pitch">
+            <span class="badge">MUST 02</span>
+            <h4>구름처럼 부드러운 발색</h4>
+            <div class="keywords">
+              <span>#클라우드발색</span><span>#부드러운라이너</span
+              ><span>#뭉침없음</span>
+            </div>
+            <p>
+              또렷하지만 과하지 않은 <b>클라우드 발색</b>. 입술에 녹아드는 느낌,
+              경계 뜨지 않음, 끌리지 않는 텍스처 강조.
+            </p>
+          </div>
+          <div class="pitch">
+            <span class="badge">MUST 03</span>
+            <h4>6컬러 — 데일리 누드부터 무드 딥까지</h4>
+            <div class="keywords">
+              <span>#6컬러</span><span>#데일리누드</span
+              ><span>#퍼스널컬러</span>
+            </div>
+            <p>
+              받으신 호수의 <b>무드/퍼스널컬러</b>를 직접 언급. 웜톤·쿨톤 기준
+              어디에 어울리는지 한 줄 코멘트 권장.
+            </p>
+          </div>
+          <div class="pitch">
+            <span class="badge">MUST 04</span>
+            <h4>라이너+틴트 콤보 활용</h4>
+            <div class="keywords">
+              <span>#립콤보</span><span>#블러드립</span><span>#립메이크업</span>
+            </div>
+            <p>
+              라이너만 / 라이너+틴트 두 버전 연출. "립 메이크업의 완성도를
+              올려주는 아이템" 포지셔닝.
+            </p>
+          </div>
+          <div class="pitch">
+            <span class="badge">MUST 05</span>
+            <h4>데일리 지속력 · 번짐 최소</h4>
+            <div class="keywords">
+              <span>#지속력</span><span>#번짐없음</span><span>#오피스룩</span>
+            </div>
+            <p>
+              몇 시간 착용 후 변화 사진 1컷 권장. 마스크·식사 후 경계 유지되는지
+              체감 서술.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 컬러 라인업 -->
+      <section class="sec">
+        <h2><span class="num">2</span>컬러 라인업 (6 호수)</h2>
+        <p class="lead">
+          포스팅 본문에 받으신 호수의 <b>정식 컬러명 + 무드 설명</b>을 반드시
+          1회 이상 언급해 주세요.
+        </p>
+        <div class="color-grid">
+          <div class="color-card">
+            <div class="chip" style="background: #6e3a3f"></div>
+            <div>
+              <div class="no">01</div>
+              <div class="name">포지 드림</div>
+              <div class="mood">깊은 무드의 다크 로즈</div>
+            </div>
+          </div>
+          <div class="color-card">
+            <div class="chip" style="background: #b96878"></div>
+            <div>
+              <div class="no">02</div>
+              <div class="name">비터 페탈</div>
+              <div class="mood">쌉싸름한 더스티 페탈 핑크</div>
+            </div>
+          </div>
+          <div class="color-card">
+            <div class="chip" style="background: #c47b78"></div>
+            <div>
+              <div class="no">03</div>
+              <div class="name">로즈 티</div>
+              <div class="mood">은은한 장미차 누드 로즈</div>
+            </div>
+          </div>
+          <div class="color-card">
+            <div class="chip" style="background: #d4988a"></div>
+            <div>
+              <div class="no">04</div>
+              <div class="name">피치 버터</div>
+              <div class="mood">부드러운 피치 베이지 누드</div>
+            </div>
+          </div>
+          <div class="color-card">
+            <div class="chip" style="background: #d07560"></div>
+            <div>
+              <div class="no">05</div>
+              <div class="name">선셋 베일</div>
+              <div class="mood">노을빛 코랄 베일</div>
+            </div>
+          </div>
+          <div class="color-card">
+            <div class="chip" style="background: #9a5d4e"></div>
+            <div>
+              <div class="no">06</div>
+              <div class="name">시나몬 번</div>
+              <div class="mood">따뜻한 시나몬 브라운 누드</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 포스팅 구조 -->
+      <section class="sec">
+        <h2><span class="num">3</span>포스팅 구조 가이드 (1,500자+)</h2>
+        <p class="lead">
+          아래 7단계 구조로 작성해주시면 검수 프리패스입니다. 각 단계별 예시
+          참고.
+        </p>
+        <div class="steps">
+          <div class="step">
+            <div class="n"></div>
+            <div>
+              <h4>도입 — 요즘 고민/상황</h4>
+              <p>
+                "요즘 립 라이너 뭐 쓰시나요?" "입술 볼륨이 고민이신 분들께" 등
+                공감 문장으로 시작.
+              </p>
+              <div class="eg">
+                <b>예시:</b> 요즘 립 라이너가 다시 유행이라던데, 저도 며칠
+                전부터 제대로 써보고 있어요.
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n"></div>
+            <div>
+              <h4>제품 소개 — 정식명 + 가격 + 컬러 수</h4>
+              <p>
+                "탐뷰티 더 클라우드 플럼핑 립 라이너 (정가 14,000원 · 6컬러)"
+                형태로 1회 이상 정확히 표기.
+              </p>
+              <div class="eg">
+                <b>예시:</b> 오늘 소개할 제품은
+                <b>탐뷰티 더 클라우드 플럼핑 립 라이너</b>, 14,000원에 6가지
+                컬러로 출시된 신상이에요.
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n"></div>
+            <div>
+              <h4>패키지 · 디테일 컷</h4>
+              <p>케이스 · 심 · 캡 · 클로즈업. 제품명 각인이 보이도록 촬영.</p>
+              <div class="eg">
+                <b>사진 3컷</b> (전면 / 각인 클로즈업 / 심 텍스처)
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n"></div>
+            <div>
+              <h4>발색 · 스와치</h4>
+              <p>
+                받으신 호수의 발색을 손등·입술에 각각.
+                <b>조명 밝은 자연광</b>에서 촬영. 컬러명 캡션 필수.
+              </p>
+              <div class="eg">
+                <b>예시:</b> 제가 받은 03 로즈 티는 은은한 장미차 톤으로, 웜톤
+                분들께 특히 잘 어울리는 누드 로즈예요.
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n"></div>
+            <div>
+              <h4>BEFORE / AFTER — 가장 중요</h4>
+              <p>
+                맨입술 사진 → 라이너 적용 후 사진. "플럼핑 효과"가 드러나도록
+                <b>동일 각도/조명</b>으로 촬영.
+              </p>
+              <div class="eg">
+                <b>예시 문구:</b> 선만 그었을 뿐인데 입술 라인이 또렷하게
+                잡히고, 경계 부분이 도톰하게 보여서 입술이 더 볼륨감 있어
+                보여요.
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n"></div>
+            <div>
+              <h4>데일리 활용 · 지속력 리뷰</h4>
+              <p>
+                출근 전 바르고 몇 시간 후 사진 1컷. 음료 마신 후, 마스크 착용 후
+                등 실생활 시나리오.
+              </p>
+              <div class="eg">
+                <b>예시 문구:</b> 커피 한 잔 마신 뒤에도 라인 경계가 크게 번지지
+                않아서, 오피스룩으로 쓰기 좋았어요.
+              </div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="n"></div>
+            <div>
+              <h4>마무리 — 추천 대상 + 해시태그</h4>
+              <p>"이런 분들께 추천" 3줄 요약 + 필수 해시태그 15~20개.</p>
+              <div class="eg">
+                <b>예시:</b> 입술이 얇아 볼륨감을 원하시는 분 / 라이너 초보이신
+                분 / 누드 톤 립 좋아하시는 분께 추천드려요.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 제목 예시 -->
+      <section class="sec">
+        <h2><span class="num">4</span>포스팅 제목 예시</h2>
+        <p class="lead">
+          아래 톤 중 한 방향을 고르시되, <b>'플럼핑 립 라이너'</b>와
+          <b>'탐뷰티'</b> 키워드는 제목에 반드시 포함.
+        </p>
+        <div class="title-list">
+          <div class="t">
+            탐뷰티 더 클라우드 플럼핑 립 라이너 솔직 후기 | 03 로즈 티 발색 리뷰
+            <span class="note">기본형 · SEO 최적</span>
+          </div>
+          <div class="t">
+            선 하나로 입술 볼륨까지 | 탐뷰티 플럼핑 립 라이너 2주 사용기
+            <span class="note">후킹형 · 소구점 직결</span>
+          </div>
+          <div class="t">
+            립 라이너 초보도 쉬운 데일리 립 | 탐뷰티 클라우드 플럼핑 라이너
+            <span class="note">타겟형 · 초보 니즈</span>
+          </div>
+          <div class="t">
+            웜톤 누드립 찾으시는 분들께 | 탐뷰티 플럼핑 립 라이너 피치 버터
+            <span class="note">퍼스널컬러형 · 호수 맞춤</span>
+          </div>
+          <div class="t">
+            요즘 핫한 플럼핑 라이너 6컬러 비교 | 탐뷰티 더 클라우드 플럼핑 립
+            라이너
+            <span class="note">비교/정리형</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 필수 키워드 (SEO) -->
+      <section class="sec">
+        <h2><span class="num">5</span>필수 키워드 (네이버 SEO)</h2>
+        <p class="lead">
+          본문에 <b>자연스럽게</b> 노출되도록 배치. 빨간색 칩은 본문 3회 이상,
+          기타는 1~2회.
+        </p>
+        <div class="kw-box">
+          <div class="kw-card">
+            <div class="title">1순위 키워드 (본문 3회 이상)</div>
+            <div class="chips">
+              <span class="chip strong">플럼핑 립 라이너</span>
+              <span class="chip strong">탐뷰티</span>
+              <span class="chip strong">클라우드 플럼핑</span>
+            </div>
+          </div>
+          <div class="kw-card">
+            <div class="title">2순위 키워드 (1~2회)</div>
+            <div class="chips">
+              <span class="chip">립 라이너 추천</span>
+              <span class="chip">데일리 립</span>
+              <span class="chip">누드 립</span>
+              <span class="chip">립 라이너 사용법</span>
+              <span class="chip">입술 볼륨</span>
+              <span class="chip">립 메이크업</span>
+            </div>
+          </div>
+          <div class="kw-card">
+            <div class="title">롱테일 키워드 (제목·소제목에 1개)</div>
+            <div class="chips">
+              <span class="chip">립 라이너 초보</span>
+              <span class="chip">웜톤 누드립</span>
+              <span class="chip">쿨톤 로즈립</span>
+              <span class="chip">2030 데일리 립</span>
+              <span class="chip">봄 신상 립</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. 사진 디렉션 (메인 목적) -->
+      <section class="sec">
+        <h2><span class="num">6</span>사진 디렉션 — 이 캠페인의 메인 목적</h2>
+        <p class="lead">
+          글보다 <b>사진이 1순위</b>입니다. 탐뷰티 공식 SNS·상세페이지에
+          활용될 수 있어요. 10컷 구도 가이드 참고하여 촬영 부탁드립니다.
+        </p>
+        <!-- 6-A. 베스트 10컷 디렉션 -->
+        <h3>6-A. 베스트 10컷 구도 디렉션</h3>
+        <p class="lead">
+          ★ 우선 컷(1~5)은 반드시 촬영. 6~10은 블로그 풍성도를 위해 권장. 각
+          컷에 표시된 <b>구도 다이어그램</b>을 참고하세요.
+        </p>
+
+        <div class="shots">
+          <!-- 01 PACKAGE HERO -->
+          <div class="shot">
+            <div
+              class="frame"
+              style="background: linear-gradient(135deg, #fef8f3, #fdeee4)"
+            >
+              <span class="no">01</span><span class="ratio">1:1</span>
+              <div class="diag">
+                <div
+                  class="diag-box"
+                  style="background: linear-gradient(135deg, #fef8f3, #f8ddd0)"
+                >
+                  <div class="third-v" style="left: 33.3%"></div>
+                  <div class="third-v" style="left: 66.6%"></div>
+                  <div class="third-h" style="top: 33.3%"></div>
+                  <div class="third-h" style="top: 66.6%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 58%;
+                      top: 25%;
+                      width: 14%;
+                      height: 55%;
+                      background: linear-gradient(
+                        180deg,
+                        #2a2a2a 0 22%,
+                        #c9a07a 22% 78%,
+                        #2a2a2a 78%
+                      );
+                      border-radius: 3px;
+                      transform: rotate(-8deg);
+                      box-shadow: 0 8px 16px -6px rgba(139, 44, 62, 0.3);
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>패키지 HERO 컷</h4>
+                <span class="pri">★ 1순위</span>
+              </div>
+              <div class="shot-meta">
+                <div><span class="k">앵글</span><br />정면 or 15° 틸트</div>
+                <div>
+                  <span class="k">배치</span><br />우측 1/3 라인에 세로 배치
+                </div>
+                <div><span class="k">거리</span><br />40~50cm</div>
+                <div>
+                  <span class="k">배경</span><br />아이보리 무지 + 가벼운 그림자
+                </div>
+              </div>
+              <div class="shot-tip">
+                💡 제품이 <b>상단 여백 25%</b>를 두고 세로로 서 있는 구도가
+                베스트. <b>각인 로고</b>가 선명하게 읽혀야 함. 그림자는 왼쪽
+                하단으로 살짝.
+              </div>
+            </div>
+          </div>
+
+          <!-- 02 SIM MACRO -->
+          <div class="shot">
+            <div
+              class="frame"
+              style="background: linear-gradient(135deg, #fdeee4, #f0cfc0)"
+            >
+              <span class="no">02</span><span class="ratio">1:1</span>
+              <div class="diag">
+                <div class="diag-box" style="background: #fdeee4">
+                  <div class="third-v" style="left: 33.3%"></div>
+                  <div class="third-h" style="top: 66.6%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 15%;
+                      top: 55%;
+                      width: 70%;
+                      height: 16%;
+                      background: linear-gradient(
+                        90deg,
+                        #2a2a2a,
+                        #c9a07a 40%,
+                        #d4856a 70%,
+                        #8b2c3e
+                      );
+                      border-radius: 20px;
+                      transform: rotate(-18deg);
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>심 매크로 클로즈업</h4>
+                <span class="pri">★ 1순위</span>
+              </div>
+              <div class="shot-meta">
+                <div><span class="k">앵글</span><br />45° 탑뷰</div>
+                <div><span class="k">배치</span><br />대각선 (좌하→우상)</div>
+                <div><span class="k">거리</span><br />매크로 15~20cm</div>
+                <div><span class="k">포커스</span><br />심 끝 크리미 질감</div>
+              </div>
+              <div class="shot-tip">
+                💡 심의 <b>촉촉한 질감</b>과 <b>컬러 발색</b>이 드러나는 각도가
+                핵심. 조명 반사로 심 표면에 살짝 윤기 도는 지점을 잡아주세요.
+              </div>
+            </div>
+          </div>
+
+          <!-- 03 SWATCH -->
+          <div class="shot">
+            <div class="frame" style="background: #fef8f3">
+              <span class="no">03</span><span class="ratio">4:5</span>
+              <div class="diag">
+                <div class="diag-box">
+                  <div class="third-h" style="top: 33.3%"></div>
+                  <div class="third-h" style="top: 66.6%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 20%;
+                      top: 15%;
+                      width: 60%;
+                      height: 70%;
+                      background: radial-gradient(
+                        ellipse at 50% 40%,
+                        #f0cfc0,
+                        #e8b89a 60%,
+                        transparent 80%
+                      );
+                      border-radius: 40%;
+                    "
+                  ></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 35%;
+                      top: 40%;
+                      width: 10%;
+                      height: 20%;
+                      background: #b96878;
+                      border-radius: 6px;
+                      opacity: 0.9;
+                    "
+                  ></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 47%;
+                      top: 40%;
+                      width: 10%;
+                      height: 20%;
+                      background: #c47b78;
+                      border-radius: 6px;
+                      opacity: 0.9;
+                    "
+                  ></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 59%;
+                      top: 40%;
+                      width: 10%;
+                      height: 20%;
+                      background: #d4988a;
+                      border-radius: 6px;
+                      opacity: 0.9;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>손등 스와치</h4>
+                <span class="pri">★ 1순위</span>
+              </div>
+              <div class="shot-meta">
+                <div><span class="k">앵글</span><br />완전 탑뷰 (90°)</div>
+                <div>
+                  <span class="k">배치</span><br />손등을 화면 중앙에 꽉 차게
+                </div>
+                <div><span class="k">거리</span><br />25~30cm</div>
+                <div>
+                  <span class="k">촬영</span><br />스와치
+                  <b>3~5회 그라데이션</b>
+                </div>
+              </div>
+              <div class="shot-tip">
+                💡 <b>호수명·컬러명</b>을 사진 위 캡션으로 얹을 자리 상단에 20%
+                여백 확보. 스와치는 얇게 번지게 → 진하게 그라데이션.
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 BEFORE 맨입술 -->
+          <div class="shot">
+            <div class="frame" style="background: #ede8e0">
+              <span class="no">04</span><span class="ratio">4:5</span>
+              <div class="diag">
+                <div class="diag-box" style="background: #ede8e0">
+                  <div class="third-h" style="top: 50%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 30%;
+                      top: 42%;
+                      width: 40%;
+                      height: 16%;
+                      background: radial-gradient(
+                        ellipse at 50% 50%,
+                        #b8828a,
+                        #a06871 50%,
+                        transparent 70%
+                      );
+                      filter: blur(1.5px);
+                      border-radius: 40%;
+                      opacity: 0.75;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>맨입술 BEFORE</h4>
+                <span class="pri">★ 1순위</span>
+              </div>
+              <div class="shot-meta">
+                <div><span class="k">앵글</span><br />정면 수평</div>
+                <div>
+                  <span class="k">프레이밍</span><br />코끝~턱선 (입술 중앙)
+                </div>
+                <div><span class="k">거리</span><br />25~30cm</div>
+                <div><span class="k">표정</span><br />무표정, 입 다물기</div>
+              </div>
+              <div class="shot-tip">
+                💡 립밤도 <b>바르지 말고</b> 촬영. AFTER와
+                <b>완전히 같은 각도·거리·조명</b>으로 찍어야 비교 의미가
+                있습니다. 삼각대 강추.
+              </div>
+            </div>
+          </div>
+
+          <!-- 05 AFTER 적용 -->
+          <div class="shot">
+            <div
+              class="frame"
+              style="background: linear-gradient(135deg, #fdeee4, #f8ddd0)"
+            >
+              <span class="no">05</span><span class="ratio">4:5</span>
+              <div class="diag">
+                <div
+                  class="diag-box"
+                  style="background: linear-gradient(135deg, #fdeee4, #f8ddd0)"
+                >
+                  <div class="third-h" style="top: 50%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 28%;
+                      top: 40%;
+                      width: 44%;
+                      height: 20%;
+                      background: radial-gradient(
+                        ellipse at 50% 50%,
+                        #8b2c3e 0%,
+                        #b05060 40%,
+                        #d4856a 55%,
+                        transparent 70%
+                      );
+                      border-radius: 40%;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>라이너 AFTER (플럼핑 강조)</h4>
+                <span class="pri">★ 1순위</span>
+              </div>
+              <div class="shot-meta">
+                <div><span class="k">앵글</span><br />04와 동일</div>
+                <div><span class="k">프레이밍</span><br />04와 동일</div>
+                <div><span class="k">포인트</span><br />라인 경계 도톰하게</div>
+                <div>
+                  <span class="k">표정</span><br />04와 동일 (차이 최소화)
+                </div>
+              </div>
+              <div class="shot-tip">
+                💡 <b>라인만 그린 상태</b>가 1차. 선만으로 입술이 도톰해
+                보이는지가 핵심. 하이라이터 얹으면 플럼핑 시각 효과 UP (옵션).
+              </div>
+            </div>
+          </div>
+
+          <!-- 06 3/4 HALF -->
+          <div class="shot">
+            <div
+              class="frame"
+              style="background: linear-gradient(135deg, #8b2c3e, #4a1d2a)"
+            >
+              <span class="no">06</span><span class="ratio">4:5</span>
+              <div class="diag">
+                <div
+                  class="diag-box"
+                  style="background: linear-gradient(160deg, #8b4c5e, #6b2d3a)"
+                >
+                  <div class="third-v" style="left: 33.3%"></div>
+                  <div class="third-v" style="left: 66.6%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 10%;
+                      top: 15%;
+                      width: 55%;
+                      height: 70%;
+                      background: radial-gradient(
+                        ellipse at 60% 40%,
+                        #a85d6e 10%,
+                        #6b2d3a 60%,
+                        transparent 80%
+                      );
+                      filter: blur(1.5px);
+                      border-radius: 45%;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>3/4 측면 하프샷</h4>
+                <span class="pri soft">추천</span>
+              </div>
+              <div class="shot-meta">
+                <div>
+                  <span class="k">앵글</span><br />측면 3/4 (얼굴 왼쪽 3/4 노출)
+                </div>
+                <div>
+                  <span class="k">배치</span><br />얼굴 좌 1/3, 우 2/3 여백
+                </div>
+                <div>
+                  <span class="k">자세</span><br />턱 살짝 내리고 시선 위
+                </div>
+                <div><span class="k">프레이밍</span><br />쇄골~이마</div>
+              </div>
+              <div class="shot-tip">
+                💡 옆에서도 입술 라인이 <b>도톰하게 살아있는 각도</b>. 우측 2/3
+                여백은 <b>카피 들어갈 자리</b>로 비워두세요.
+              </div>
+            </div>
+          </div>
+
+          <!-- 07 LAYERED -->
+          <div class="shot">
+            <div class="frame" style="background: #fef8f3">
+              <span class="no">07</span><span class="ratio">1:1</span>
+              <div class="diag">
+                <div class="diag-box">
+                  <div class="third-v" style="left: 50%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 15%;
+                      top: 35%;
+                      width: 70%;
+                      height: 30%;
+                      background: radial-gradient(
+                        ellipse at 50% 50%,
+                        #8b2c3e 5%,
+                        #c47b78 35%,
+                        #d4988a 55%,
+                        transparent 70%
+                      );
+                      border-radius: 45%;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>라이너 + 틴트 레이어드</h4>
+                <span class="pri soft">추천</span>
+              </div>
+              <div class="shot-meta">
+                <div><span class="k">앵글</span><br />정면 매크로</div>
+                <div>
+                  <span class="k">프레이밍</span><br />입술 전체 + 인중·턱 약간
+                </div>
+                <div><span class="k">거리</span><br />20~25cm</div>
+                <div><span class="k">포커스</span><br />라이너 경계 선명</div>
+              </div>
+              <div class="shot-tip">
+                💡 라이너 경계가 <b>밖에서 안으로 그라데이션</b>되는 구조가
+                보여야 함. 치아·혀 노출 X, 입 가볍게 다물기.
+              </div>
+            </div>
+          </div>
+
+          <!-- 08 DAILY MOOD -->
+          <div class="shot">
+            <div
+              class="frame"
+              style="background: linear-gradient(135deg, #fef8f3, #f0cfc0)"
+            >
+              <span class="no">08</span><span class="ratio">3:4</span>
+              <div class="diag">
+                <div
+                  class="diag-box"
+                  style="background: linear-gradient(135deg, #fef8f3, #f0cfc0)"
+                >
+                  <div class="third-v" style="left: 66.6%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 20%;
+                      top: 15%;
+                      width: 40%;
+                      height: 55%;
+                      background: radial-gradient(
+                        ellipse at 50% 40%,
+                        #e8b89a 30%,
+                        #c9a07a 70%,
+                        transparent 90%
+                      );
+                      filter: blur(1px);
+                      border-radius: 45%;
+                      opacity: 0.85;
+                    "
+                  ></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 70%;
+                      top: 55%;
+                      width: 8%;
+                      height: 30%;
+                      background: linear-gradient(
+                        180deg,
+                        #2a2a2a 0 22%,
+                        #c9a07a 22% 78%,
+                        #2a2a2a 78%
+                      );
+                      border-radius: 2px;
+                      transform: rotate(15deg);
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>데일리 무드 연출컷</h4>
+                <span class="pri soft">추천</span>
+              </div>
+              <div class="shot-meta">
+                <div><span class="k">앵글</span><br />정면 or 45° 탑뷰</div>
+                <div><span class="k">구성</span><br />모델 + 손에 제품</div>
+                <div><span class="k">의상</span><br />화이트·베이지·크림톤</div>
+                <div>
+                  <span class="k">장소</span><br />드레스룸·거울 앞·창가
+                </div>
+              </div>
+              <div class="shot-tip">
+                💡 <b>블로그 썸네일 후보</b> 컷. 모델 얼굴 왼쪽, 제품 오른쪽
+                배치. 과한 필터·스티커 X.
+              </div>
+            </div>
+          </div>
+
+          <!-- 09 DURATION -->
+          <div class="shot">
+            <div class="frame" style="background: #fef8f3">
+              <span class="no">09</span><span class="ratio">1:1</span>
+              <div class="diag">
+                <div class="diag-box">
+                  <div class="third-v" style="left: 50%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 8%;
+                      top: 30%;
+                      width: 36%;
+                      height: 40%;
+                      background: radial-gradient(
+                        ellipse at 50% 50%,
+                        #8b2c3e,
+                        #b05060 45%,
+                        transparent 65%
+                      );
+                      border-radius: 45%;
+                    "
+                  ></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 56%;
+                      top: 30%;
+                      width: 36%;
+                      height: 40%;
+                      background: radial-gradient(
+                        ellipse at 50% 50%,
+                        #8b2c3e,
+                        #b05060 45%,
+                        transparent 65%
+                      );
+                      border-radius: 45%;
+                      opacity: 0.85;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>지속력 비교 (2컷 병치)</h4>
+                <span class="pri soft">추천</span>
+              </div>
+              <div class="shot-meta">
+                <div>
+                  <span class="k">앵글</span><br />정면 매크로 (동일 각도)
+                </div>
+                <div><span class="k">시간</span><br />직후 / 4~5시간 뒤</div>
+                <div>
+                  <span class="k">편집</span><br />좌우 병치 후 시간 캡션
+                </div>
+                <div><span class="k">조건</span><br />음료 1회 이상 음용</div>
+              </div>
+              <div class="shot-tip">
+                💡 두 컷 모두 <b>동일 조명·거리</b>. 라인 경계가 유지되는지
+                보여주는 게 목적. 식사 전/후 버전도 OK.
+              </div>
+            </div>
+          </div>
+
+          <!-- 10 FLATLAY -->
+          <div class="shot">
+            <div
+              class="frame"
+              style="background: linear-gradient(135deg, #fef8f3, #fdeee4)"
+            >
+              <span class="no">10</span><span class="ratio">1:1</span>
+              <div class="diag">
+                <div class="diag-box">
+                  <div class="third-v" style="left: 33.3%"></div>
+                  <div class="third-v" style="left: 66.6%"></div>
+                  <div class="third-h" style="top: 33.3%"></div>
+                  <div class="third-h" style="top: 66.6%"></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 35%;
+                      top: 25%;
+                      width: 10%;
+                      height: 50%;
+                      background: linear-gradient(
+                        180deg,
+                        #2a2a2a 0 22%,
+                        #c9a07a 22% 78%,
+                        #2a2a2a 78%
+                      );
+                      border-radius: 3px;
+                      transform: rotate(-20deg);
+                    "
+                  ></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 55%;
+                      top: 55%;
+                      width: 20%;
+                      height: 20%;
+                      background: #e8b89a;
+                      border-radius: 50%;
+                      opacity: 0.5;
+                    "
+                  ></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 15%;
+                      top: 62%;
+                      width: 14%;
+                      height: 14%;
+                      background: #d4856a;
+                      border-radius: 50%;
+                      opacity: 0.4;
+                    "
+                  ></div>
+                  <div
+                    class="diag-subject"
+                    style="
+                      left: 72%;
+                      top: 20%;
+                      width: 12%;
+                      height: 12%;
+                      background: #c9a07a;
+                      border-radius: 50%;
+                      opacity: 0.4;
+                    "
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div class="shot-body">
+              <div class="title">
+                <h4>플랫레이 (장식컷)</h4>
+                <span class="pri soft">추천</span>
+              </div>
+              <div class="shot-meta">
+                <div><span class="k">앵글</span><br />완전 탑뷰 (90°)</div>
+                <div>
+                  <span class="k">구성</span><br />제품 + 꽃잎 + 스와치종이
+                </div>
+                <div><span class="k">배경</span><br />린넨 or 한지</div>
+                <div>
+                  <span class="k">배치</span><br />3분할 교차점에 주요 피사체
+                </div>
+              </div>
+              <div class="shot-tip">
+                💡 포스팅 <b>마무리 장식용</b>. 과한 소품 대신 꽃잎 2~3장으로
+                여백 살리기. 대각선 흐름이 예뻐요.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6-B. 금지 구도 -->
+        <h3>6-B. 이런 사진은 금지</h3>
+        <div class="ban">
+          <div class="col ok">
+            <h4>✅ 좋은 사진 체크</h4>
+            <ul>
+              <li>자연광 · 웜 뉴트럴 배경</li>
+              <li>제품명 각인이 1컷 이상 <b>선명</b></li>
+              <li>BEFORE/AFTER <b>동일 세팅</b></li>
+              <li>색감 원본에 가깝게</li>
+              <li>피사체가 <b>3분할 교차점</b>에 배치</li>
+              <li>여백 확보 (카피 얹을 자리)</li>
+            </ul>
+          </div>
+          <div class="col ng">
+            <h4>🚫 피해야 할 구도</h4>
+            <ul>
+              <li>어두운 실내 · 황색 백열광</li>
+              <li>검정·빨강 등 원색 배경</li>
+              <li>과한 필터 · 뷰티필터로 입술 변형</li>
+              <li>전면 셀카 (왜곡 심함)</li>
+              <li>치아·혀 노출된 립 클로즈업</li>
+              <li>타 브랜드 제품 동반 등장</li>
+              <li>손톱·손 관리 안 된 스와치</li>
+              <li>컬러가 실제와 달라 보이는 과보정</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 6-C. 제출 기준 -->
+        <h3>6-C. 사진 제출 기준</h3>
+        <div class="check">
+          <div class="check-item">
+            <b>원본 파일(JPG)</b>을 블로그 포스팅과 <b>별도로</b> 담당자에게
+            전달
+          </div>
+          <div class="check-item">
+            최소 해상도 3000 × 3000px · 용량 2MB 이상
+
+          </div>
+          <div class="check-item">
+            재활용 동의서 동봉 (탐뷰티 공식 SNS·상세페이지 노출용)
+          </div>
+
+      </section>
+
+      <!-- 7. 해시태그 -->
+      <section class="sec">
+        <h2><span class="num">7</span>필수 해시태그</h2>
+        <p class="lead">
+          포스팅 하단에 아래 태그를 모두 포함해주세요. (순서 상관 없음)
+        </p>
+        <div class="hashtag-box">
+          #탐뷰티 #탐뷰티립라이너 #더클라우드플럼핑립라이너 #클라우드플럼핑
+          #플럼핑라이너 #플럼핑립라이너 #립라이너 #립라이너추천 #누드립
+          #데일리립 #립메이크업 #입술볼륨 #퍼스널컬러 #웜톤립 #쿨톤립 #봄신상립
+          #체험단 #내돈내산아님 #협찬
+        </div>
+      </section>
+
+      <!-- 8. 금지 표현 -->
+      <section class="sec">
+        <h2>
+          <span class="num">8</span>OK / 금지 표현 (화장품 표시·광고 준수)
+        </h2>
+        <p class="lead">
+          화장품법상 치료/효능 표현은 금지됩니다. 아래 안전 표현을 사용해주세요.
+        </p>
+        <div class="ban">
+          <div class="col ok">
+            <h4>✅ 사용 가능 표현</h4>
+            <ul>
+              <li>입술에 <b>볼륨감 있어 보이는</b> 연출</li>
+              <li>라인이 <b>또렷하게 잡혀</b>요</li>
+              <li><b>도톰해 보이는</b> 입술 표현</li>
+              <li>발색이 <b>선명하고 부드러워</b>요</li>
+              <li>경계 없이 <b>자연스럽게 밀착</b>돼요</li>
+              <li><b>색감이 오래 유지</b>되는 편이에요</li>
+            </ul>
+          </div>
+          <div class="col ng">
+            <h4>🚫 금지 표현</h4>
+            <ul>
+              <li>입술이 실제로 <b>커진다/두꺼워진다</b> (효능 단정)</li>
+              <li><b>주름이 없어진다</b>, <b>피부가 재생된다</b></li>
+              <li><b>의학적 치료/효과</b> 관련 단어</li>
+              <li><b>100%</b>, <b>최고</b>, <b>완벽</b> 등 절대 표현</li>
+              <li>타 브랜드 <b>실명 비교/비방</b></li>
+              <li>공식적으로 확인되지 않은 <b>성분 효능</b> 주장</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. 유의사항 -->
+      <section class="sec">
+        <h2><span class="num">9</span>꼭 지켜주세요</h2>
+        <div class="check">
+          <div class="check-item">
+            제품 정식명 "<b>더 클라우드 플럼핑 립 라이너</b>" 본문 1회 이상
+            정확히 표기 (축약 X)
+          </div>
+          <div class="check-item">
+            브랜드 "<b>탐뷰티</b>" 한글 표기 (TAM BEAUTY 병기 가능)
+          </div>
+          <div class="check-item">
+            포스팅 상·하단에
+            <b>"탐뷰티로부터 제품을 제공받아 작성된 후기"</b> 문구 노출 (공정위
+            가이드)
+          </div>
+          <div class="check-item">타 브랜드 제품명 본문·사진 등장 금지</div>
+          <div class="check-item">본 가이드 문서 외부 공유 금지</div>
+          <div class="check-item">
+            포스팅 공개 후 <b>캡처 or URL</b>을 담당자에게 최종 리포트
+          </div>
+        </div>
+      </section>
+
+      <div class="footer">
+        © TAM BEAUTY · 더 클라우드 플럼핑 립 라이너 · 네이버 블로그 체험단
+        가이드 · 2026.04
+      </div>
+    </div>
+  </body>
+</html>
